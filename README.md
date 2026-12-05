@@ -47,4 +47,4 @@ I am Agu Obinna Victor, a 13-year-old JSS3 student in Enugu, Nigeria, with a str
 ---
 
 ## 📫 Contact
-* **GitHub:** [https://github.com](https://github.com) *(Update this link with your exact GitHub username)*
+* **GitHub:** [https://github.com](https://github.com) *(aguvictor905@gmail.com)*
